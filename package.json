@@ -1,0 +1,23 @@
+{
+  "name": "color-generator",
+  "version": "1.0.0",
+  "description": "initial commit",
+  "main": "App.jsx",
+  "scripts": {
+    "test": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAli/WazirAly07.git"
+  },
+  "keywords": [
+    "Muhammad",
+    "ALi"
+  ],
+  "author": "Muhammad Ali",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MuhammadAli/WazirAly07/issues"
+  },
+  "homepage": "https://github.com/MuhammadAli/WazirAly07#readme"
+}
